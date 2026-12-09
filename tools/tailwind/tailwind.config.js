@@ -1,5 +1,10 @@
-tailwind.config = {
+/** Same theme the site used with the Tailwind CDN script (assets/js/tailwind-config.js). */
+module.exports = {
   darkMode: "class",
+  content: [
+    "../../*.html",
+    "../../assets/**/*.js"
+  ],
   theme: {
     extend: {
       colors: {
@@ -20,5 +25,9 @@ tailwind.config = {
         display: ["Rubik", "sans-serif"]
       }
     }
-  }
+  },
+  plugins: [
+    require("@tailwindcss/forms"),
+    require("@tailwindcss/container-queries")
+  ]
 };

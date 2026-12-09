@@ -921,3 +921,6 @@ html.a11y-hc footer::before { background: #fff !important; }
   .lx-card:hover::before { opacity: 0; }
   #lx-top { bottom: calc(20px + env(safe-area-inset-bottom, 0px)); }
 }
+
+/* Icon names live in data-icon (not in the text), so crawlers and AI readers do not see "call", "chat" etc. as page text. The icon font still renders them as ligatures. */
+.material-symbols-outlined::before { content: attr(data-icon); }

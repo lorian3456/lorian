@@ -33,7 +33,7 @@
     { src: "assets/partners/elevators/schindler.png", name: "שינדלר" },
     { src: "assets/partners/elevators/al-rad.png", name: "על־רד הנדסת מעליות" },
     { src: "assets/partners/elevators/kol-lift.png", name: "כל ליפט" },
-    { src: "assets/partners/elevators/elevator-co.jpg", name: "חברת מעליות" }
+    { src: "assets/partners/elevators/elevator-co.jpg", name: "" }
   ];
 
   function motionAllowed() {
@@ -143,7 +143,7 @@
       }
       if (prevBtn) prevBtn.disabled = current === 0;
       if (nextBtn) nextBtn.disabled = current === total - 1;
-      if (live) live.textContent = "קומה " + (current + 1) + " מתוך " + total + ": " + elevators[current].name;
+      if (live) live.textContent = "קומה " + (current + 1) + " מתוך " + total + (elevators[current].name ? ": " + elevators[current].name : "");
       logo.classList.remove("is-pop");
       void logo.offsetWidth;
       logo.classList.add("is-pop");
